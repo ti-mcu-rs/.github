@@ -1,10 +1,10 @@
-# Rust for Texas Instruments MSPM0 microcontrollers
+# Rust for Texas Instruments microcontrollers
 
-This organization exists to host crates for using MSPM0 microcontrollers in Rust.
+This organization exists to host crates for using Texas Instruments microcontrollers in Rust.
 
-At the moment this project is focusing on adding an MSPM0 HAL to [embassy].
+At the moment this project is focusing on adding an MSPM0/M33 support to [embassy].
 
-For more direct use of the hardware, you may be interested in the `mspm0-metapac`
+For more direct use of the hardware, you may be interested in the `msp-metapac`
 crate (currently not released).
 
 We also have a [Matrix chat]
