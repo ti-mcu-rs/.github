@@ -10,4 +10,4 @@ crate (currently not released).
 We also have a [Matrix chat]
 
 [embassy]: https://github.com/embassy-rs/embassy
-[Matrix chat]: https://matrix.to/#/#mspm0-rs:matrix.org
+[Matrix chat]: https://matrix.to/#/#ti-mcu-rs:matrix.org
